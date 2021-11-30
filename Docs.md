@@ -153,6 +153,8 @@ Defined in `src/lib/components/shared`
 <LocalMap height={400} location="berlin" showDistricts />
 ```
 
+By default, rbb styles loaded from `src/lib/assets/map-styles/rbb.json` are applied to the Bing layer. Check out [Microsoft's documentation](https://docs.microsoft.com/en-us/bingmaps/styling/map-style-sheet-entries) to define a custom style sheet.
+
 ## Headless components
 
 Defined in `src/lib/components/shared/headless`
