@@ -1,6 +1,8 @@
 > 🚧🚧🚧 **Under construction** 🚧🚧🚧
 
-## Stores (`src/lib/stores`)
+## Stores
+
+Defined in `src/lib/stores`
 
 Import a store as:
 
@@ -16,7 +18,9 @@ The store can then be accessed by calling `$myStore`.
 
 If you make use of javascript-controlled animations (like Svelte's `tweened` or `spring`), then please make sure to provide an alternative for users that prefer reduced motion.
 
-## Actions (`src/lib/actions`)
+## Actions
+
+Defined in `src/lib/actions`
 
 ### `use:css`
 
@@ -137,7 +141,9 @@ The initialization `options` are passed to `Component` on creation; see [Svelte'
 
 **Note:** `Component` must render an element that is uniquely identified by `id`.
 
-## Components (`src/lib/components/shared`)
+## Components
+
+Defined in `src/lib/components/shared`
 
 ### `LocalMap`
 
@@ -147,7 +153,9 @@ The initialization `options` are passed to `Component` on creation; see [Svelte'
 <LocalMap location="berlin" showDistricts />
 ```
 
-## Headless components (`src/lib/components/shared/headless`)
+## Headless components
+
+Defined in `src/lib/components/shared/headless`
 
 Headless components are unstyled, higher-order components that "orchestrate" provided content in a specific way. They typically consume other components (either through slots or props) and connect them in useful ways.
 
