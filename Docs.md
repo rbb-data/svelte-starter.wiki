@@ -6,7 +6,7 @@ Defined in `src/lib/stores`
 
 Import a store as:
 
-```svelte
+```javascript
 import myStore from '$lib/stores/myStore';
 ```
 
