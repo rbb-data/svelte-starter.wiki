@@ -150,7 +150,7 @@ Defined in `src/lib/components/shared`
 `LocalMap` renders a Bing-powered map of Berlin or Brandenburg. Optionally, you can show Berlin's Bezirke or Brandenburg's Kreise on the map. For example:
 
 ```svelte
-<LocalMap location="berlin" showDistricts />
+<LocalMap height={400} location="berlin" showDistricts />
 ```
 
 ## Headless components
