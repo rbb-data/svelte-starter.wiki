@@ -1,5 +1,3 @@
-> 🚧🚧🚧 **Under construction** 🚧🚧🚧
-
 ## Stores
 
 Defined in `src/lib/stores`
